@@ -86,4 +86,4 @@ BuyableShotgunShells, ShipLootPlus, HealthMetrics, Cruiser_Additions, LateCompan
 
 ## Hinweis zu AI
 
-Diese Mod wurde mit Hilfe von AI generiert.
+Diese Mod wurde mit Hilfe von AI generiert: Code, Texte und Icon wurden mit Claude (Claude Code von Anthropic) erstellt.

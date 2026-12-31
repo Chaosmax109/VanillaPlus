@@ -1,3 +1,6 @@
+## 1.22.2
+- AI disclosure: the README, the description and the mod file now name the AI that was used (Claude by Anthropic). No changes in the game.
+
 ## 1.22.1
 - README: added a note that this mod was generated with the help of AI. No changes in the game.
 

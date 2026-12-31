@@ -29,7 +29,7 @@ namespace VanillaPlus
         // Kept from the old name "VanillaPlusSuite": the settings file is called like this, and BepInEx loads only one
         // of both if somebody still has the old mod installed.
         public const string Guid = "vanillaplus.suite";
-        public const string Version = "1.22.1";
+        public const string Version = "1.22.2";
         internal static ManualLogSource Log;
         internal static Harmony H;
 

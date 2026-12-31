@@ -1,3 +1,6 @@
+## 1.22.2
+- AI-Hinweis: README, Beschreibung und Mod-Datei nennen jetzt die verwendete AI (Claude von Anthropic). Keine Änderungen im Spiel.
+
 ## 1.22.1
 - README: Hinweis ergänzt, dass die Mod mit Hilfe von AI generiert wurde. Keine Änderungen im Spiel.
 
