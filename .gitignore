@@ -1,0 +1,10 @@
+# Holds a copy of the game's own code: never upload
+/obj/
+# Personal save files
+/save-backup/
+/dist/
+# Test pictures; the ones worth showing are in docs/images
+/*.jpg
+/*.png
+!/icon.png
+*.log
