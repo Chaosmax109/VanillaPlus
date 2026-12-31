@@ -1,3 +1,6 @@
+## 1.22.1
+- README: Hinweis ergänzt, dass die Mod mit Hilfe von AI generiert wurde. Keine Änderungen im Spiel.
+
 ## 1.22.0
 - Spieler mit Farbe hinterlassen außerhalb des Schiffs Fußspuren in ihrer Farbe (`Coloured footprints`, `Footprints per player`).
 - Spielerliste: Man kann jetzt auch keine Farbe haben. Niemand bekommt mehr automatisch eine.

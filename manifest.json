@@ -1,6 +1,6 @@
 {
     "name": "VanillaPlus",
-    "version_number": "1.22.0",
+    "version_number": "1.22.1",
     "website_url": "https://github.com/Chaosmax109/VanillaPlus",
     "description": "Vanilla+ all in one: reserved slots, better spray paint, fast dropship, configurable teleporters, ship loot, buyable shotgun shells, health display and a better Cruiser. Host-synced config.",
     "dependencies": ["BepInEx-BepInExPack-5.4.2100"]

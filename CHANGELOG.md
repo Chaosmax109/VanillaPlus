@@ -1,3 +1,6 @@
+## 1.22.1
+- README: added a note that this mod was generated with the help of AI. No changes in the game.
+
 ## 1.22.0
 - Players with a colour leave footprints in it outside the ship (`Coloured footprints`, `Footprints per player`).
 - Player list: you can now have no colour. Nobody gets one automatically any more.

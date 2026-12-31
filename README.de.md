@@ -83,3 +83,7 @@ BuyableShotgunShells, ShipLootPlus, HealthMetrics, Cruiser_Additions, LateCompan
 - **M** schaltet den Bildschirm im Armaturenbrett ein und aus. Er zeigt den Cruiser von schräg hinten.
 - **P** stellt den Cruiser auf Parken.
 - Items im Cruiser liegen im Orbit nach etwa 3 Sekunden im selbstsortierenden Schrank, wenn er am Magneten hängt. Was nicht passt, kommt auf den Boden.
+
+## Hinweis zu AI
+
+Diese Mod wurde mit Hilfe von AI generiert.

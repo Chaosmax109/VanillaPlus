@@ -79,3 +79,7 @@ Both are off by default and are switched on under `17. Debug`:
 If one of these mods is active, the matching part of VanillaPlus switches itself off (see the log):
 ReservedItemSlotCore, BetterSprayPaint, FasterItemDropship, BetterBetterTeleporter,
 BuyableShotgunShells, ShipLootPlus, HealthMetrics, Cruiser_Additions, LateCompany, SelfSortingStorage, MoreCompany.
+
+## AI disclosure
+
+This mod was generated with the help of AI.
